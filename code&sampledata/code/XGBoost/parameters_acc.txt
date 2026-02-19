@@ -1,0 +1,4 @@
+{'learning_rate': 0.1, 'n_estimators': 100, 'max_depth': 5, 'reg_lambda': 3.1374724267568976}
+
+0.9277153585068594
+absScore = 3.388737613000001
